@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>幹細胞美容皮膚治療 効果判定アンケート</title>
+    <style>
+        body { font-family: "Hiragino Kaku Gothic ProN", Meiryo, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #fcf4f4; }
+        h1 { text-align: center; color: #d35400; margin-bottom: 20px; }
+        h2 { font-size: 1.2em; color: #fff; background-color: #e67e22; padding: 10px 15px; border-radius: 5px; margin-top: 30px; margin-bottom: 15px; }
+        .container { background: #fff; padding: 20px; border-radius: 8px; border: 1px solid #e0e0e0; margin-bottom: 20px; }
+        .form-group { display: flex; flex-direction: column; margin-bottom: 15px; }
+        .form-group label { font-size: 0.9em; font-weight: bold; color: #555; margin-bottom: 5px; }
+        .form-group input { padding: 8px; border: 1px solid #ccc; border-radius: 4px; font-size: 1em; }
+        .checkbox-group { display: flex; flex-wrap: wrap; gap: 10px; background: #f9f9f9; padding: 10px; border-radius: 4px; border: 1px solid #eee; }
+        .checkbox-group label { font-size: 0.9em; cursor: pointer; display: flex; align-items: center; margin-right: 10px; font-weight: normal; }
+        .rating-scale { display: flex; justify-content: space-between; margin: 20px 0; padding: 0 10px; position: relative; }
+        .rating-scale::before { content: ''; position: absolute; top: 14px; left: 25px; right: 25px; height: 2px; background: #ddd; z-index: 0; }
+        .rating-option { z-index: 1; text-align: center; background: #fff; padding: 0 5px; }
+        .rating-option input { transform: scale(1.5); margin-bottom: 5px; cursor: pointer; }
+        .rating-desc { font-size: 0.8em; color: #777; margin-top: 2px; }
+        textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 1em; min-height: 80px; box-sizing: border-box; }
+        .submit-btn { background-color: #d35400; color: white; border: none; padding: 15px 40px; font-size: 1.1em; font-weight: bold; border-radius: 5px; cursor: pointer; transition: background 0.3s; display: block; margin: 30px auto; }
+        .submit-btn:hover { background-color: #e67e22; }
+        @media (max-width: 600px) { .rating-scale { flex-wrap: wrap; justify-content: center; gap: 10px; } .rating-scale::before { display: none; } .rating-option { width: 30%; border: 1px solid #eee; border-radius: 5px; padding: 10px; margin-bottom: 5px; } }
+    </style>
+</head>
+<body>
+    <h1>幹細胞美容皮膚治療 効果判定アンケート</h1>
+    <form action="https://formsubmit.co/yrclinicginza@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="幹細胞美容皮膚(日本語) 回答あり">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <div class="container">
+            <div class="form-group">
+                <label>お名前</label>
+                <input type="text" name="患者名" required placeholder="お名前を入力してください">
+            </div>
+            <div class="form-group">
+                <label>記入日</label>
+                <input type="date" name="記入日" id="entry_date">
+            </div>
+            <div class="form-group">
+                <label>治療部位（複数選択可）</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="治療部位" value="額"> 額</label>
+                    <label><input type="checkbox" name="治療部位" value="目尻・目の下"> 目尻・目の下</label>
+                    <label><input type="checkbox" name="治療部位" value="頬"> 頬</label>
+                    <label><input type="checkbox" name="治療部位" value="ほうれい線"> ほうれい線</label>
+                    <label><input type="checkbox" name="治療部位" value="首"> 首</label>
+                    <label><input type="checkbox" name="治療部位" value="手の甲"> 手の甲</label>
+                    <label><input type="checkbox" name="治療部位" value="その他"> その他</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>治療目的・効果（複数選択可）</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="治療目的" value="しわ"> しわ</label>
+                    <label><input type="checkbox" name="治療目的" value="たるみ"> たるみ</label>
+                    <label><input type="checkbox" name="治療目的" value="ニキビ跡"> ニキビ跡</label>
+                    <label><input type="checkbox" name="治療目的" value="肌質改善"> 肌質改善</label>
+                    <label><input type="checkbox" name="治療目的" value="毛穴"> 毛穴</label>
+                    <label><input type="checkbox" name="治療目的" value="創傷治癒促進"> 創傷治癒促進</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2>患者様ご記入欄</h2>
+            <p style="font-weight: bold; margin-bottom: 20px;">Q. 施術前に比べて今は？</p>
+            <div class="rating-scale">
+                <div class="rating-option"><input type="radio" name="患者評価" value="0" id="p0"><label for="p0">0</label><div class="rating-desc">変化なし</div></div>
+                <div class="rating-option"><input type="radio" name="患者評価" value="1.0" id="p1"><label for="p1">1.0</label></div>
+                <div class="rating-option"><input type="radio" name="患者評価" value="2.0" id="p2"><label for="p2">2.0</label></div>
+                <div class="rating-option"><input type="radio" name="患者評価" value="3.0" id="p3"><label for="p3">3.0</label></div>
+                <div class="rating-option"><input type="radio" name="患者評価" value="4.0" id="p4"><label for="p4">4.0</label></div>
+                <div class="rating-option"><input type="radio" name="患者評価" value="5.0" id="p5"><label for="p5">5.0</label><div class="rating-desc">非常に良い</div></div>
+            </div>
+            <div style="margin-top: 15px;"><label><input type="checkbox" name="患者評価" value="分からない" onchange="toggleRating(this)"> 分からない</label></div>
+            <div style="margin-top: 25px;">
+                <label style="font-weight: bold; display: block; margin-bottom: 5px;">その他気になったことを自由に書き込んで下さい</label>
+                <textarea name="患者コメント" placeholder="例：肌のハリが出てきた、小じわが目立たなくなった等"></textarea>
+            </div>
+        </div>
+
+        <button type="submit" class="submit-btn">送 信</button>
+    </form>
+    <script>
+        window.onload = function() { document.getElementById("entry_date").valueAsDate = new Date(); };
+        function toggleRating(c) { document.querySelectorAll('input[type="radio"][name="患者評価"]').forEach(r => { r.checked=false; r.disabled=c.checked; }); }
+    </script>
+</body>
+</html>
